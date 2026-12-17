@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536063037978",
+    "project_id": "meditakip-e66af",
+    "storage_bucket": "meditakip-e66af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536063037978:android:24bb5cb9985417786877a3",
+        "android_client_info": {
+          "package_name": "com.example.meditakip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhNb2g7gzNf0tE0Zm9sqDXP0LKRgK9hMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
